@@ -1,5 +1,6 @@
 # 📡 NAS 状态监控器 - 墨水屏版
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 ![image](https://github.com/ShaderFallback/NAS-Status-Monitor-E-Ink-Display/blob/main/Image/image1.png)
 
